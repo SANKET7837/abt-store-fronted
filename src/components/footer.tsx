@@ -19,7 +19,7 @@ export const Footer = () => {
       <FootNavBar />
       <div className="flex w-full flex-col items-center border-neutral-200 border-t bg-accent px-4 py-6 text-foreground md:flex-row dark:border-neutral-700">
         <div className="ml-20">
-          <p className="text-center text-neutral-500 text-sm dark:text-neutral-400">
+          <p className="text-center text-neutral-500 text-sm dark:text-neutral-400 ">
             <span className="mr-2">&#169;</span>2023-2025 ABT, Inc. All rights
             reserved.
           </p>

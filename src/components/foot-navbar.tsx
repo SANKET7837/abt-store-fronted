@@ -36,7 +36,9 @@ export const FootNavBar = () => {
           <div className="flex h-8 w-[6rem] items-center gap-1 rounded-md border border-neutral-600 bg-background px-3 py-2 text-foreground dark:border-neutral-700 dark:bg-black">
             <span>&#9650;</span>
             <hr className="h-full border-neutral-700 border-r" />
-            <span>Deploy</span>
+            <Link href={"https://vercel.com/templates/next.js/nextjs-commerce"}>
+              Deploy
+            </Link>
           </div>
         </div>
       </div>

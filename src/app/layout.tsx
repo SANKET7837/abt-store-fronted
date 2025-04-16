@@ -8,6 +8,7 @@ import ClientProvider from "@/providers/client-provider";
 import { MyProvider } from "@/providers/context-api";
 import QueryProvider from "@/providers/query-provider";
 import { ThemeProvider } from "@/providers/theme";
+import { Toaster } from "sonner";
 
 export const metadata: Metadata = {
   title: "ABT | Store",
@@ -84,6 +85,7 @@ export default function RootLayout({
               <ClientProvider>
                 <Header />
                 {children}
+                <Toaster />
                 <Footer />
               </ClientProvider>
             </QueryProvider>
@@ -93,3 +95,17 @@ export default function RootLayout({
     </html>
   );
 }
+
+// import { Toaster } from "@/components/ui/toaster"
+
+// export default function RootLayout({ children }) {
+//   return (
+//     <html lang="en">
+//       <head />
+//       <body>
+//         <main>{children}</main>
+//         <Toaster />
+//       </body>
+//     </html>
+//   )
+// }

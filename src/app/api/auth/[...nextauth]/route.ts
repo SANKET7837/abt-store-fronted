@@ -74,7 +74,7 @@ export const authOptions: NextAuthOptions = {
         formData.append("password", credentials.password);
 
         try {
-          const { data } = await apiform.put("/login/", formData);
+          const { data } = await apiform.post("/login/", formData);
 
           if (data?.access_token && data?.refresh_token) {
             return {
