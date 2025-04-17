@@ -261,9 +261,12 @@ export const Header = () => {
                           USD
                         </span>
                       </div>
-                      <Button className="mt-2 mb-2 w-full rounded-lg bg-blue-600 py-2 font-semibold text-white hover:bg-blue-700">
-                        Proceed To Checkout
-                      </Button>
+                      <Link href="/information">
+                        {" "}
+                        <Button className="mt-2 mb-2 w-full rounded-lg bg-blue-600 py-2 font-semibold text-white hover:bg-blue-700">
+                          Proceed To Checkout
+                        </Button>
+                      </Link>
                     </div>
                   </>
                 )}
